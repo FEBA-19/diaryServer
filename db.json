@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "username": "Rachel",
+      "email": "rachel@gmail.com",
+      "password": "rach@12345",
+      "id": "BnOLyE-kOLQ"
+    }
+  ],
+  "diaries": [
+    {
+      "title": "Day 1",
+      "content": "The ceiling tiles seem to be counting themselves again today as the hum of the refrigerator harmonizes with a distant siren that might actually be a cat in a very small tuxedo. I found a blue button in my pocket that definitely wasn't there when the sun was at its three-o'clock posture, and now I suspect the laundry basket of harboring secret political ambitions involving lint and mismatched socks. If the clouds were made of mashed potatoes, gravity would be a much saltier experience, yet here I sit pondering the structural integrity of a dream I had about a bicycle made of frozen orange juice. The calendar says it’s Tuesday, but the air smells like the color purple and the sound of a stapler hitting a pile of velvet. I should probably tell the mailbox that I’ve retired from the hobby of collecting shadows, though the shadows themselves seem perfectly content to loiter near the radiator without paying rent or offering any snacks. Somewhere in the middle of this thought, a spoon decided to become a metaphor for existential dread, but it got distracted by a shiny bit of aluminum foil and now it’s just a spoon again, resting in a drawer that dreams of being a forest.",
+      "createdAt": "26/04/2026 - Sunday 2:55:20 PM",
+      "updatedAt": "26/04/2026 - Sunday 11:35:54 PM",
+      "username": "Rachel",
+      "id": "gOnT-UAj0JY"
+    },
+    {
+      "title": "Day 2",
+      "content": "What an Aweful day!!",
+      "createdAt": "26/04/2026 - Sunday 9:22:47 PM",
+      "username": "Rachel",
+      "id": "HCZxh7frKVM"
+    }
+  ]
+
+}
